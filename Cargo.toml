@@ -17,7 +17,7 @@
 
 [package]
 name = "object_store"
-version = "0.11.2"
+version = "0.11.2+wasix.1"
 edition = "2021"
 license = "MIT/Apache-2.0"
 readme = "README.md"
@@ -84,12 +84,3 @@ http = "1.1.0"
 [[test]]
 name = "get_range_file"
 path = "tests/get_range_file.rs"
-
-[patch.crates-io]
-tokio = { git = "https://github.com/wasix-org/tokio.git", branch = "wasix-1.47.0" }
-reqwest = { git = "https://github.com/wasix-org/reqwest.git", branch = "wasix-0.12.22" }
-rustls = { git = "https://github.com/wasix-org/rustls.git", branch = "wasix-0.23.31" }
-rustls-native-certs = { git = "https://github.com/wasix-org/rustls-native-certs.git", branch = "wasix-0.8.1" }
-tower = { git = "https://github.com/wasix-org/tower.git", branch = "wasix-0.5.2" }
-tower-layer = { git = "https://github.com/wasix-org/tower.git", branch = "wasix-0.5.2" }
-tower-service = { git = "https://github.com/wasix-org/tower.git", branch = "wasix-0.5.2" }
